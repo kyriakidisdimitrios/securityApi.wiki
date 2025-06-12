@@ -21,52 +21,50 @@ This project is a lightweight Spring Boot application that demonstrates a simple
 1. Clone the repository:
    ```bash
    git clone https://github.com/kyriakidisdimitrios/securityApi.git
+   ```
+2. Import into IntelliJ or your favorite IDE as a **Maven Project**
+3. Set your MySQL credentials in `application.properties`
+4. Run:
+   ```bash
+   mvn spring-boot:run
+   ```
 
-Import into IntelliJ or your favorite IDE as a Maven Project
+---
 
-Set your MySQL credentials in application.properties
+## 🧪 Testing
 
-Run:
-
-bash
-Αντιγραφή
-Επεξεργασία
-mvn spring-boot:run
-🧪 Testing
 Run tests with:
 
-bash
-Αντιγραφή
-Επεξεργασία
+```bash
 mvn test
-🚀 Deployment
-Artifacts are published to GitHub Packages:
+```
 
-xml
-Αντιγραφή
-Επεξεργασία
+---
+
+## 🚀 Deployment
+
+Artifacts are published to GitHub Packages:
+```xml
 <dependency>
   <groupId>io.github.kyriakidisdimitrios</groupId>
   <artifactId>securityApi</artifactId>
   <version>0.0.1</version>
 </dependency>
-Ensure your ~/.m2/settings.xml is configured with a GitHub token for access.
+```
 
-🔗 Links
-[Repository](https://github.com/kyriakidisdimitrios/securityApi)
-
-[Releases](https://github.com/kyriakidisdimitrios/securityApi/releases)
-
-[Maven Package](https://github.com/kyriakidisdimitrios/securityApi/packages)
-
-✍️ Author
-Developed by Kyriakidis Dimitrios
-GitHub: [@kyriakidisdimitrios](https://github.com/kyriakidisdimitrios)
-
-yaml
-Αντιγραφή
-Επεξεργασία
+Ensure your `~/.m2/settings.xml` is configured with a GitHub token for access.
 
 ---
 
-Let me know if you'd like to add pages for setup, usage examples, API docs, or admin features next.
+## 🔗 Links
+
+- [Repository](https://github.com/kyriakidisdimitrios/securityApi)
+- [Releases](https://github.com/kyriakidisdimitrios/securityApi/releases)
+- [Maven Package](https://github.com/kyriakidisdimitrios/securityApi/packages)
+
+---
+
+## ✍️ Author
+
+Developed by **Kyriakidis Dimitrios**  
+GitHub: [@kyriakidisdimitrios](https://github.com/kyriakidisdimitrios)
